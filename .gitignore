@@ -1,0 +1,17 @@
+# Visual Studio / build output
+.vs/
+bin/
+obj/
+*.user
+*.suo
+
+# Archives and unfinished downloads
+*.zip
+*.crdownload
+*.TMP
+
+# Local data saved by the app (contains user logins)
+DataDocument/
+
+# Real connection strings (copy from connectionStrings.example.config)
+connectionStrings.config
